@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Vritika Makwana — developer, dreamer, creative mind">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F9DCEB"/><stop offset=".52" stop-color="#E7DFFC"/><stop offset="1" stop-color="#D9EFF7"/>
+  </linearGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#A88CB7" opacity=".22"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="28" fill="url(#dots)"/>
+<circle cx="1050" cy="72" r="72" fill="#FFF9FC" opacity=".42"/>
+<circle cx="1110" cy="210" r="105" fill="#CBE7EC" opacity=".48"/>
+<path d="M0 245 Q170 190 330 250 T650 235 T950 245 T1200 210 V300 H0Z" fill="#FFF9FC" opacity=".62"/>
+<g fill="none" stroke="#9C7DAA" stroke-width="3" opacity=".7">
+ <path d="M90 70c20-28 40 28 60 0s40 28 60 0"/><path d="M1000 130c18-24 36 24 54 0s36 24 54 0"/>
+ <path d="M940 45l8 17 18 3-13 12 3 18-16-9-16 9 3-18-13-12 18-3z"/>
+</g>
+<g fill="#fff" opacity=".9"><circle cx="160" cy="205" r="5"/><circle cx="220" cy="110" r="4"/><circle cx="875" cy="65" r="5"/><circle cx="1080" cy="250" r="4"/></g>
+<text x="600" y="128" text-anchor="middle" font-family="Trebuchet MS, Arial, sans-serif" font-size="57" font-weight="700" fill="#5E4B68">Vritika Makwana</text>
+<text x="600" y="174" text-anchor="middle" font-family="Trebuchet MS, Arial, sans-serif" font-size="23" letter-spacing="3" fill="#786482">DEVELOPER  ✦  DREAMER  ✦  CREATIVE MIND</text>
+<text x="600" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#786482">a little logic, a lot of imagination</text>
+</svg>
